@@ -1,1 +1,1 @@
-![](https://github.com/Rodri4s/My-Portafolio/main/Portafolio.png)
+![](https://github.com/Rodri4s/My-Portafolio/blob/main/Portafolio.png)
