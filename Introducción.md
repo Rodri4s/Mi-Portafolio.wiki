@@ -6,3 +6,5 @@
 ## - Diseño Gemelo Digital
 ## - Emprendimiento Tecnológico
 ## - Motor Stirling
+## - Análisis de Materiales y Manufactura
+## - Implementación de Sistemas Mecatrónicos
