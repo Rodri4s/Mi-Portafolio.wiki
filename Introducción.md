@@ -1,4 +1,4 @@
-![](https://github.com/Rodri4s/My-Portafolio/blob/main/Portafolio.png)
+![](https://github.com/Rodri4s/My-Portafolio/blob/main/Personal%20Info/Portafolio.png)
 
 # [Curriculum Vitae](https://github.com/Rodri4s/My-Portafolio/tree/main/Personal%20Info/Resume.pdf)
 # Contenidos
