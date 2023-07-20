@@ -1,4 +1,4 @@
-![](https://github.com/Rodri4s/My-Portafolio/blob/main/Personal%20Info/Portafolio.pdf)
+![](https://github.com/Rodri4s/My-Portafolio/blob/main/Personal%20Info/Portafolio.png)
 
 # [Curriculum Vitae](https://github.com/Rodri4s/Mi-Portafolio/blob/main/Personal%20Info/Curriculum%20Vitae%202023.pdf)  
 Para observar el CV, presionar el link anterior.
